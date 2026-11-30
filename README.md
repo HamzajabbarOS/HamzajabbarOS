@@ -1,24 +1,24 @@
-<div align="center">
+<div align="center" dir="rtl">
 
-# Hamza Jabbar Hussein Al-Bajlan
-### حمزه جبار حسين الباجلان
+# حمزه جبار حسين الباجلان
 
-Creator of **HamzaOS** — an operating system with its own kernel, written from scratch.
-صاحب **HamzaOS** — نظام تشغيل بنواة خاصة مكتوبة من الصفر.
+مؤسس نظام التشغيل **HamzaOS** ومطوّره، وهو نظام تشغيل له نواة خاصة كُتبت من الصفر.
 
-[**⬇ Download HamzaOS / تحميل النظام**](https://github.com/HamzajabbarOS/HamzaOS-Release/releases/latest)
+[**⬇ تحميل النظام**](https://github.com/HamzajabbarOS/HamzaOS-Release/releases/latest)
 
 </div>
 
 ![HamzaOS](https://raw.githubusercontent.com/HamzajabbarOS/HamzaOS-Release/main/screenshots/desktop.png)
 
-**HamzaOS**
-- Own 64-bit kernel, multi-core, NVMe / USB, networking, sound.
-- Arabic and English desktop.
-- Hamza Guard system protection.
-- Signed system images (**HamzaJabbarH101OS**).
-- Web browser with audio and video.
+<div dir="rtl">
 
-نواة 64 بت خاصة، واجهة عربية وإنكليزية، حماية Hamza Guard، ونسخ مختومة بتوقيع **HamzaJabbarH101OS**.
+**نظام HamzaOS**
+- نواة 64 بت خاصة تعمل على جميع أنوية المعالج، مع دعم أقراص NVMe وذاكرات USB والإنترنت والصوت.
+- واجهة بالعربية والإنجليزية تدعم الكتابة من اليمين إلى اليسار.
+- حماية «حارس حمزة» لملفات النظام.
+- نسخ مختومة بتوقيع رقمي باسم **HamzaJabbarH101OS**.
+- متصفح ويب كامل يشغّل الصوت والفيديو.
 
-© 2026 Hamza Jabbar Hussein Al-Bajlan. All rights reserved.
+© 2026 حمزه جبار حسين الباجلان. جميع الحقوق محفوظة.
+
+</div>
