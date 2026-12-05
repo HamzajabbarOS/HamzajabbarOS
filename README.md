@@ -4,11 +4,11 @@
 
 مؤسس نظام التشغيل **HamzaOS** ومطوّره، وهو نظام تشغيل له نواة خاصة كُتبت من الصفر.
 
-[**⬇ تحميل النظام**](https://github.com/HamzajabbarOS/HamzaOS-Release/releases/latest)
+[**⬇ تحميل النظام**](https://github.com/HamzaOS-Official/HamzaOS/releases/latest)
 
 </div>
 
-![HamzaOS](https://raw.githubusercontent.com/HamzajabbarOS/HamzaOS-Release/main/screenshots/desktop.png)
+![HamzaOS](https://raw.githubusercontent.com/HamzaOS-Official/HamzaOS/main/screenshots/desktop.png)
 
 <div dir="rtl">
 
